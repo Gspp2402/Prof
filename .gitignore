@@ -1,0 +1,13 @@
+# Materiale d'esame e derivati: restano solo in locale
+esami/*/fonti/*/*
+esami/*/trascrizioni/*/*
+esami/*/capitoli/*
+esami/*/indice/*
+esami/*/figure/
+esami/*/output/
+!**/.gitkeep
+
+_to_delete/
+__pycache__/
+*.bak
+.claude/settings.local.json

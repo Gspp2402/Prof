@@ -1,0 +1,12 @@
+# Ambiente del progetto Prof. Creazione:   conda env create -f environment.yml
+# Aggiornamento dopo una modifica:       conda env update -f environment.yml --prune
+name: prof
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - matplotlib
+  - ffmpeg      # GIF e video
+  - poppler     # lettura delle pagine PDF scansionate
+  - nodejs>=20.10   # skill anatomy
