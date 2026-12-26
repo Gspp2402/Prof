@@ -17,13 +17,12 @@ Rivedere se gli indici risultano poveri.
 
 ## ADR-5: un ambiente conda per progetto
 Alternativa: riusare l'ambiente di GenZ Smart AI. Scartata: spostare o cambiare un progetto
-romperebbe gli altri. Scelto `environment.yml` per progetto (prof, integratore).
+romperebbe gli altri. Scelto `environment.yml` per progetto.
 Conseguenza: spazio su disco duplicato; versioni non bloccate oltre Python 3.12.
 
-## ADR-6: l'integratore è un'opzione di /prof
+## ADR-6: la revisione degli appunti è un'opzione di /prof
 Alternative: progetto separato; unione. Scelta l'unione: un solo comando e un solo ambiente.
 Le regole stanno in `.claude/skills/prof/integra.md`, lette solo con --integra.
-La vecchia cartella Integratore non è stata cancellata; le modifiche là non arrivano qui.
 
 ## ADR-7: fonti separate per tipo
 `fonti/{dispense,libri,appunti}`: hanno affidabilità e scopo diversi.

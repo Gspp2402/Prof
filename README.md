@@ -5,7 +5,7 @@ Claude Code (abbonamento o crediti API), Python 3, libri già convertiti con Min
 Per convertire i PDF in Markdown su Kaggle c'è il notebook del repo
 [pdf2md](https://github.com/Gspp2402/pdf2md): l'uscita ha i segnaposto `<!-- pagine A-B -->`.
 
-## Appunti del professore (ex Integratore)
+## Appunti del professore
 Metti i .md in `esami/<esame>/fonti/dispense/` (pagine marcate `<!-- pagina N -->`), poi:
 
     /prof ENS --integra modello MA, pag 36
@@ -17,7 +17,7 @@ Risultati in `esami/<esame>/output/`.
 `/prof --lazy <domanda>`: risposte brevi su dubbi e formule, senza leggere le fonti.
 
 ## Disegni
-Skill `disegno` (matplotlib) e `anatomy` (copia da Integratore, indipendente dall'originale).
+Skill `disegno` (matplotlib) e `anatomy`.
 Usano l'ambiente conda `prof`, da creare una volta: `conda env create -f environment.yml`.
 
 ## Nuovo esame
