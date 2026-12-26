@@ -2,6 +2,8 @@
 
 ## Requisiti
 Claude Code (abbonamento o crediti API), Python 3, libri già convertiti con MinerU.
+Per convertire i PDF in Markdown su Kaggle c'è il notebook del repo
+[pdf2md](https://github.com/Gspp2402/pdf2md): l'uscita ha i segnaposto `<!-- pagine A-B -->`.
 
 ## Appunti del professore (ex Integratore)
 Metti i .md in `esami/<esame>/fonti/dispense/` (pagine marcate `<!-- pagina N -->`), poi:
